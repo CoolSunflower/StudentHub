@@ -19,7 +19,7 @@ export const studentsData: Student[] = [
     name: "Student 2",
     grade: "B+",
     course: "Business Administration",
-    gender: "female",
+    gender: "male",
   },
   {
     id: 3,
